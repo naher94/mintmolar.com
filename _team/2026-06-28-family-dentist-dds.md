@@ -3,6 +3,7 @@ name: Dr. Sana Butt
 title: Family Dentist DDS
 role: doctor
 order: 1
+photo: /assets/images/IMG_4131.jpg
 bio: >-
   Welcome! I'm so glad you're here. My goal is to provide compassionate,
   personalized dental care in a comfortable environment where every patient
